@@ -1,0 +1,1646 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cozy Winter Deutsch: Adventskalender A1–A2 für Teens</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <style>
+    /* =========================================================================
+       COZY CHRISTMAS & WINTER TEEN PALETTE (DEUTSCH A1–A2 EDITION)
+       ========================================================================= */
+    :root {
+      --bg-forest-deep: #071916;
+      --bg-forest: #0d2622;
+      --bg-forest-light: #153c35;
+      --berry-crimson: #881337;
+      --berry-bright: #9f1239;
+      --berry-glow: #be123c;
+      --honey-gold: #f59e0b;
+      --honey-light: #fbbf24;
+      --honey-glow: #fde68a;
+      --cream-parchment: #fffdf7;
+      --cream-warm: #fef3c7;
+      --pine-emerald: #065f46;
+      --plum-cozy: #581c87;
+      --text-light: #ffffff;
+      --text-cream: #fef3c7;
+      --text-ink: #1e293b;
+      --card-shadow: 0 14px 28px -8px rgba(0, 0, 0, 0.52);
+      --gold-halo: 0 0 24px rgba(245, 158, 11, 0.55);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 50% 0%, var(--bg-forest-light) 0%, var(--bg-forest) 50%, var(--bg-forest-deep) 100%);
+      color: var(--text-light);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+      position: relative;
+      line-height: 1.55;
+    }
+
+    /* Peppermint Candy-Cane & Gold Festive Border Bar */
+    .candy-border {
+      height: 9px;
+      width: 100%;
+      background: repeating-linear-gradient(
+        -45deg,
+        #9f1239,
+        #9f1239 14px,
+        #fffdf7 14px,
+        #fffdf7 28px,
+        #f59e0b 28px,
+        #f59e0b 42px,
+        #065f46 42px,
+        #065f46 56px
+      );
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+      position: relative;
+      z-index: 10;
+    }
+
+    /* Snowfall & Confetti Canvases */
+    #snowCanvas, #confettiCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    #snowCanvas { z-index: 1; }
+    #confettiCanvas { z-index: 100; }
+
+    /* Twinkling Fairy Lights Header Bar */
+    .fairy-lights {
+      display: flex;
+      justify-content: center;
+      gap: 1.45rem;
+      padding: 0.7rem 0.5rem 0;
+      position: relative;
+      z-index: 2;
+      overflow: hidden;
+    }
+
+    .bulb {
+      width: 12px;
+      height: 19px;
+      border-radius: 50% 50% 50% 50% / 35% 35% 65% 65%;
+      position: relative;
+      animation: cozyTwinkle 2.1s infinite alternate ease-in-out;
+    }
+
+    .bulb::before {
+      content: "";
+      position: absolute;
+      top: -5px;
+      left: 3px;
+      width: 6px;
+      height: 5px;
+      background: #1f2937;
+      border-radius: 2px;
+    }
+
+    .bulb:nth-child(4n+1) { background: #fde047; box-shadow: 0 0 14px #fde047; animation-delay: 0s; }
+    .bulb:nth-child(4n+2) { background: #fb7185; box-shadow: 0 0 14px #fb7185; animation-delay: 0.5s; }
+    .bulb:nth-child(4n+3) { background: #34d399; box-shadow: 0 0 14px #34d399; animation-delay: 1s; }
+    .bulb:nth-child(4n+4) { background: #38bdf8; box-shadow: 0 0 14px #38bdf8; animation-delay: 1.5s; }
+
+    @keyframes cozyTwinkle {
+      0% { opacity: 0.5; transform: scale(0.94); }
+      100% { opacity: 1; transform: scale(1.08); }
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 1.25rem 1.25rem 3.25rem;
+      position: relative;
+      z-index: 2;
+      flex: 1;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      margin-bottom: 1.85rem;
+    }
+
+    .level-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: linear-gradient(135deg, var(--berry-bright), var(--berry-crimson));
+      border: 1.5px solid var(--honey-gold);
+      color: var(--cream-parchment);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.38rem 1.1rem;
+      border-radius: 999px;
+      box-shadow: 0 6px 18px rgba(136, 19, 55, 0.5);
+      margin-bottom: 0.8rem;
+    }
+
+    h1 {
+      font-family: "Lora", Georgia, serif;
+      font-size: clamp(1.95rem, 4.4vw, 2.95rem);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #ffffff;
+      text-shadow: 0 3px 0 #4c0519, 0 10px 24px rgba(0, 0, 0, 0.5);
+      margin-bottom: 0.45rem;
+    }
+
+    h1 span {
+      color: var(--honey-glow);
+      font-style: italic;
+    }
+
+    .subtitle {
+      color: #ccfbf1;
+      font-size: 1rem;
+      max-width: 640px;
+      margin: 0 auto 1.45rem;
+      font-weight: 400;
+    }
+
+    /* Progress Bar Card */
+    .progress-card {
+      max-width: 580px;
+      margin: 0 auto;
+      background: linear-gradient(145deg, rgba(136, 19, 55, 0.94), rgba(76, 5, 25, 0.96));
+      border: 1.5px solid var(--honey-gold);
+      border-radius: 20px;
+      padding: 1rem 1.4rem;
+      box-shadow: var(--card-shadow);
+    }
+
+    .progress-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 0.55rem;
+      color: var(--cream-parchment);
+    }
+
+    .progress-count {
+      background: var(--honey-light);
+      color: #451a03;
+      padding: 0.22rem 0.78rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 800;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 13px;
+      background: rgba(0, 0, 0, 0.45);
+      border-radius: 999px;
+      padding: 2px;
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: repeating-linear-gradient(
+        -45deg,
+        #fbbf24,
+        #fbbf24 10px,
+        #34d399 10px,
+        #34d399 20px
+      );
+      transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Responsive Calendar Grid: 6 Desktop, 4 Tablet, 2 Mobile */
+    .calendar-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 1.05rem;
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 980px) {
+      .calendar-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .calendar-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.85rem;
+      }
+    }
+
+    /* Cozy Festive Door Cards */
+    .door {
+      position: relative;
+      aspect-ratio: 1 / 1.15;
+      border-radius: 20px;
+      padding: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      text-align: center;
+      cursor: pointer;
+      user-select: none;
+      border: 2px solid rgba(255, 253, 247, 0.26);
+      box-shadow: var(--card-shadow);
+      transition: transform 0.24s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.24s ease, border-color 0.24s ease;
+      overflow: hidden;
+      color: #ffffff;
+    }
+
+    .door.theme-berry {
+      background: linear-gradient(155deg, #9f1239 0%, #6b0f2a 100%);
+    }
+    .door.theme-forest {
+      background: linear-gradient(155deg, #065f46 0%, #04382a 100%);
+    }
+    .door.theme-honey {
+      background: linear-gradient(155deg, #d97706 0%, #92400e 100%);
+    }
+    .door.theme-plum {
+      background: linear-gradient(155deg, #6b21a8 0%, #3b0764 100%);
+    }
+
+    .door::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top right, rgba(255, 255, 255, 0.2), transparent 64%);
+      pointer-events: none;
+    }
+
+    .door:hover:not(.locked) {
+      transform: translateY(-5px) scale(1.03);
+      border-color: var(--honey-glow);
+      box-shadow: var(--gold-halo), 0 18px 30px -6px rgba(0, 0, 0, 0.6);
+    }
+
+    .door.locked {
+      filter: saturate(0.55) brightness(0.76);
+      cursor: not-allowed;
+      border-color: rgba(255, 255, 255, 0.14);
+    }
+
+    .door.opened {
+      border-color: var(--honey-glow);
+    }
+
+    .door.completed {
+      background: linear-gradient(155deg, var(--cream-parchment) 0%, var(--cream-warm) 100%);
+      color: var(--text-ink);
+      border: 2.5px solid var(--honey-gold);
+      box-shadow: 0 10px 25px rgba(245, 158, 11, 0.35);
+    }
+
+    .door.today-highlight:not(.completed) {
+      border: 2.5px solid #fde047;
+      box-shadow: 0 0 0 3px rgba(253, 224, 71, 0.34), 0 12px 25px rgba(0, 0, 0, 0.55);
+    }
+
+    .door-header {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1;
+    }
+
+    .door-num {
+      background: rgba(0, 0, 0, 0.34);
+      color: #ffffff;
+      font-family: "Lora", Georgia, serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      min-width: 35px;
+      height: 35px;
+      padding: 0 0.45rem;
+      border-radius: 11px;
+      display: grid;
+      place-items: center;
+      border: 1.5px solid rgba(255, 253, 247, 0.35);
+    }
+
+    .door.completed .door-num {
+      background: var(--berry-crimson);
+      color: var(--cream-parchment);
+      border-color: var(--berry-bright);
+    }
+
+    .door-status {
+      font-size: 0.88rem;
+      background: rgba(255, 255, 255, 0.22);
+      width: 29px;
+      height: 29px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+    }
+
+    .door.completed .door-status {
+      background: #059669;
+      color: #ffffff;
+    }
+
+    .door-art {
+      width: 60px;
+      height: 60px;
+      display: grid;
+      place-items: center;
+      z-index: 1;
+      filter: drop-shadow(0 4px 7px rgba(0, 0, 0, 0.32));
+      transition: transform 0.25s ease;
+    }
+
+    .door:hover:not(.locked) .door-art {
+      transform: scale(1.12) rotate(-4deg);
+    }
+
+    .door-title {
+      font-size: 0.79rem;
+      font-weight: 700;
+      line-height: 1.25;
+      z-index: 1;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      min-height: 2em;
+    }
+
+    .door-tag {
+      font-size: 0.63rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background: rgba(0, 0, 0, 0.3);
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+      z-index: 1;
+    }
+
+    .door.completed .door-tag {
+      background: #059669;
+      color: #ffffff;
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-5px) rotate(-1.5deg); }
+      40% { transform: translateX(5px) rotate(1.5deg); }
+      60% { transform: translateX(-4px); }
+      80% { transform: translateX(4px); }
+    }
+
+    .shake {
+      animation: shake 0.34s ease-in-out;
+    }
+
+    /* =========================================================================
+       COZY PARCHMENT MISSION MODAL
+       ========================================================================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(4, 18, 15, 0.84);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      z-index: 50;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease;
+    }
+
+    .modal-backdrop.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-card {
+      background: linear-gradient(170deg, var(--cream-parchment) 0%, var(--cream-warm) 100%);
+      color: var(--text-ink);
+      border: 3.5px solid var(--berry-bright);
+      border-radius: 26px;
+      width: 100%;
+      max-width: 580px;
+      padding: 1.8rem;
+      box-shadow: 0 0 0 4px var(--honey-gold), 0 28px 55px rgba(0, 0, 0, 0.68);
+      transform: scale(0.94) translateY(12px);
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+      position: relative;
+      max-height: 92vh;
+      overflow-y: auto;
+    }
+
+    .modal-backdrop.active .modal-card {
+      transform: scale(1) translateY(0);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      background: var(--berry-bright);
+      border: 2px solid #ffffff;
+      color: #ffffff;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      font-size: 1.3rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+      transition: transform 0.18s ease, background 0.18s ease;
+    }
+
+    .modal-close:hover {
+      transform: scale(1.08) rotate(90deg);
+      background: var(--berry-crimson);
+    }
+
+    .modal-top {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.15rem;
+      padding-right: 2.2rem;
+    }
+
+    .modal-art {
+      width: 78px;
+      height: 78px;
+      flex-shrink: 0;
+      background: linear-gradient(145deg, var(--bg-forest-light), var(--bg-forest));
+      border: 3px solid var(--honey-gold);
+      border-radius: 20px;
+      display: grid;
+      place-items: center;
+      padding: 0.6rem;
+      box-shadow: 0 8px 18px rgba(7, 25, 22, 0.35);
+    }
+
+    .modal-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .pill {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.24rem 0.7rem;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .pill-day {
+      background: var(--berry-bright);
+      color: #ffffff;
+    }
+
+    .pill-cat {
+      background: var(--pine-emerald);
+      color: #ffffff;
+    }
+
+    .pill-time {
+      background: #fde68a;
+      color: #78350f;
+      border: 1px solid #f59e0b;
+    }
+
+    .modal-title {
+      font-family: "Lora", Georgia, serif;
+      font-size: 1.48rem;
+      font-weight: 700;
+      color: var(--berry-crimson);
+      line-height: 1.22;
+    }
+
+    .modal-mission {
+      font-size: 1.03rem;
+      line-height: 1.62;
+      color: #1e293b;
+      background: #ffffff;
+      border: 2px dashed var(--berry-bright);
+      border-radius: 16px;
+      padding: 1.2rem;
+      margin-bottom: 1.05rem;
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.04);
+    }
+
+    /* Wortschatz & Satzstarter Helper Box */
+    .vocab-box {
+      margin-bottom: 1.3rem;
+    }
+
+    .vocab-toggle {
+      background: #fef3c7;
+      border: 1.5px solid #f59e0b;
+      color: #92400e;
+      font-size: 0.87rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.48rem 1rem;
+      border-radius: 999px;
+      transition: background 0.18s ease, transform 0.15s ease;
+    }
+
+    .vocab-toggle:hover {
+      background: #fde68a;
+    }
+
+    .vocab-content {
+      display: none;
+      margin-top: 0.65rem;
+      font-size: 0.92rem;
+      color: #064e3b;
+      background: #ecfdf5;
+      border-left: 4px solid #059669;
+      padding: 0.9rem 1.05rem;
+      border-radius: 0 14px 14px 0;
+      line-height: 1.6;
+    }
+
+    .vocab-content.visible {
+      display: block;
+    }
+
+    .vocab-section-title {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #047857;
+      margin-bottom: 0.4rem;
+    }
+
+    .vocab-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .vocab-chip {
+      background: #d1fae5;
+      color: #065f46;
+      border: 1px solid #6ee7b7;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.2rem 0.62rem;
+      border-radius: 8px;
+    }
+
+    .starter-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      background: rgba(255, 255, 255, 0.82);
+      padding: 0.65rem 0.8rem;
+      border-radius: 10px;
+      border: 1px solid #a7f3d0;
+    }
+
+    .starter-list li {
+      font-style: italic;
+      color: #064e3b;
+      font-size: 0.9rem;
+    }
+
+    .starter-list li::before {
+      content: "💬 ";
+      font-style: normal;
+    }
+
+    .btn-complete {
+      width: 100%;
+      padding: 0.95rem 1.25rem;
+      border-radius: 14px;
+      border: none;
+      font-size: 1rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      transition: transform 0.15s ease, filter 0.2s ease;
+      background: linear-gradient(135deg, #059669, #065f46);
+      color: #ffffff;
+      box-shadow: 0 8px 18px rgba(6, 95, 70, 0.38);
+    }
+
+    .btn-complete:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.07);
+    }
+
+    .btn-complete.is-done {
+      background: linear-gradient(135deg, #f59e0b, #b45309);
+      color: #ffffff;
+      box-shadow: 0 8px 18px rgba(180, 83, 9, 0.35);
+    }
+
+    /* Inline Footer Confirmation Bar */
+    .confirm-bar {
+      display: none;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--berry-crimson);
+      border: 1px solid var(--honey-light);
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      color: var(--cream-parchment);
+    }
+
+    .confirm-bar.visible {
+      display: inline-flex;
+    }
+
+    .confirm-yes, .confirm-no {
+      border: none;
+      border-radius: 999px;
+      padding: 0.22rem 0.65rem;
+      font-weight: 700;
+      font-size: 0.76rem;
+      cursor: pointer;
+    }
+
+    .confirm-yes {
+      background: var(--honey-light);
+      color: #451a03;
+    }
+
+    .confirm-no {
+      background: rgba(255, 255, 255, 0.2);
+      color: #ffffff;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 4.5rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: linear-gradient(135deg, var(--berry-bright), #4c0519);
+      color: #ffffff;
+      border: 1.5px solid var(--honey-gold);
+      padding: 0.68rem 1.3rem;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      z-index: 60;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.55);
+      text-align: center;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Footer */
+    footer {
+      background: rgba(5, 19, 17, 0.94);
+      border-top: 1.5px solid rgba(245, 158, 11, 0.35);
+      padding: 0.95rem 1.25rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .footer-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.85rem;
+      font-size: 0.85rem;
+      color: #ccfbf1;
+    }
+
+    .footer-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .toggle-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--honey-glow);
+      background: rgba(245, 158, 11, 0.14);
+      border: 1px solid rgba(245, 158, 11, 0.42);
+      padding: 0.36rem 0.88rem;
+      border-radius: 999px;
+    }
+
+    .toggle-label input {
+      accent-color: #fbbf24;
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+    }
+
+    .btn-reset {
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #fecdd3;
+      padding: 0.38rem 0.88rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-reset:hover {
+      background: rgba(159, 18, 57, 0.35);
+      border-color: #fb7185;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Peppermint & Gold Festive Bar -->
+  <div class="candy-border"></div>
+
+  <!-- Twinkling Fairy Lights -->
+  <div class="fairy-lights" aria-hidden="true">
+    <span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span>
+    <span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span>
+    <span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span>
+    <span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span>
+  </div>
+
+  <!-- Snowfall & Confetti Canvases -->
+  <canvas id="snowCanvas"></canvas>
+  <canvas id="confettiCanvas"></canvas>
+
+  <div class="container">
+    <header>
+      <div class="level-badge">🎄 Cozy Winter Deutsch • Niveau A1–A2 (11–16 Jahre) ✨</div>
+      <h1>24 Tage <span>Cozy Winter</span> Deutsch</h1>
+      <p class="subtitle">
+        Jeden Tag im Dezember eine kleine, kreative und gemütliche Deutsch-Mission – ohne langweilige Grammatik-Drills, dafür mit viel Spaß!
+      </p>
+
+      <div class="progress-card">
+        <div class="progress-header">
+          <span>🎁 Dein Dezember-Fortschritt</span>
+          <span class="progress-count" id="progressText">0 / 24 Missionen geschafft</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+    </header>
+
+    <main class="calendar-grid" id="calendarGrid" aria-label="24-Tage Deutsch-Adventskalender A1-A2"></main>
+  </div>
+
+  <!-- Mission Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Fenster schließen">&times;</button>
+
+      <div class="modal-top">
+        <div class="modal-art" id="modalArt"></div>
+        <div>
+          <div class="modal-badges">
+            <span class="pill pill-day" id="modalDay">Tag 1</span>
+            <span class="pill pill-cat" id="modalCategory">Cozy Alltag</span>
+            <span class="pill pill-time" id="modalDuration">⏱ 5 Min.</span>
+          </div>
+          <h2 class="modal-title" id="modalTitle">Missionstitel</h2>
+        </div>
+      </div>
+
+      <div class="modal-mission" id="modalMission">Aufgabenbeschreibung</div>
+
+      <div class="vocab-box">
+        <button class="vocab-toggle" id="vocabToggle" type="button">💡 Wortschatz & Satzstarter anzeigen</button>
+        <div class="vocab-content" id="vocabContent">
+          <div class="vocab-section-title">Nützliche Wörter:</div>
+          <div class="vocab-list" id="vocabList"></div>
+          <div class="vocab-section-title">Satzstarter für dich:</div>
+          <ul class="starter-list" id="starterList"></ul>
+        </div>
+      </div>
+
+      <button class="btn-complete" id="btnComplete" type="button">Mission geschafft! 🎉</button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">Noch geschlossen bis Dezember!</div>
+
+  <!-- Footer Controls -->
+  <footer>
+    <div class="footer-inner">
+      <div>❄️ Klicke auf ein freigeschaltetes Türchen für deine heutige Deutsch-Mission!</div>
+      <div class="footer-controls">
+        <label class="toggle-label" title="Alle 24 Türchen sofort zum Testen oder für den Unterricht öffnen">
+          <input type="checkbox" id="previewToggle" />
+          <span>Vorschau / Alle öffnen</span>
+        </label>
+        <button class="btn-reset" id="resetBtn" type="button">Fortschritt zurücksetzen</button>
+        <div class="confirm-bar" id="confirmBar">
+          <span>Wirklich alles zurücksetzen?</span>
+          <button class="confirm-yes" id="confirmYes" type="button">Ja</button>
+          <button class="confirm-no" id="confirmNo" type="button">Nein</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bottom Peppermint & Gold Festive Bar -->
+  <div class="candy-border"></div>
+
+  <script>
+    // =========================================================================
+    // 24 BESPOKE FESTIVE & WINTER SVG ILLUSTRATIONS
+    // =========================================================================
+    const SVG_LIBRARY = {
+      cocoa: `<svg viewBox="0 0 64 64" width="100%" height="100%"><path d="M18 28 H44 V44 C44 50, 38 54, 31 54 C24 54, 18 50, 18 44 Z" fill="#9f1239" stroke="#fde68a" stroke-width="2"/><path d="M44 32 H50 A4 4 0 0 1 50 42 H44" fill="none" stroke="#fde68a" stroke-width="3.5"/><rect x="22" y="22" width="8" height="6" rx="2" fill="#ffffff"/><rect x="32" y="21" width="8" height="7" rx="2" fill="#fffbeb"/><path d="M26 16 Q24 11 27 8 M36 16 Q34 11 37 8" stroke="#ccfbf1" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>`,
+      gingerbread: `<svg viewBox="0 0 64 64" width="100%" height="100%"><circle cx="32" cy="38" r="13.5" fill="#d97706" stroke="#fde68a" stroke-width="2"/><circle cx="32" cy="18" r="9.5" fill="#d97706" stroke="#fde68a" stroke-width="2"/><path d="M13 34 L51 34" stroke="#d97706" stroke-width="8.5" stroke-linecap="round"/><path d="M23 49 L19 57 M41 49 L45 57" stroke="#d97706" stroke-width="8.5" stroke-linecap="round"/><circle cx="29" cy="16" r="1.8" fill="#ffffff"/><circle cx="35" cy="16" r="1.8" fill="#ffffff"/><path d="M28 21 Q32 24 36 21" stroke="#be123c" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="32" cy="34" r="2.2" fill="#10b981"/><circle cx="32" cy="42" r="2.2" fill="#be123c"/></svg>`,
+      snowman_headphones: `<svg viewBox="0 0 64 64" width="100%" height="100%"><circle cx="32" cy="43" r="13" fill="#ffffff" stroke="#bae6fd" stroke-width="2"/><circle cx="32" cy="24" r="9.5" fill="#ffffff" stroke="#bae6fd" stroke-width="2"/><path d="M21 24 A11 11 0 0 1 43 24" fill="none" stroke="#9f1239" stroke-width="3"/><rect x="18" y="21" width="5" height="8" rx="2.5" fill="#f59e0b"/><rect x="41" y="21" width="5" height="8" rx="2.5" fill="#f59e0b"/><circle cx="29" cy="22" r="1.6" fill="#0f172a"/><circle cx="35" cy="22" r="1.6" fill="#0f172a"/><polygon points="32,24 40,26 32,28" fill="#f97316"/><path d="M24 32 Q32 36 40 32" stroke="#10b981" stroke-width="3.5" stroke-linecap="round" fill="none"/></svg>`,
+      tree: `<svg viewBox="0 0 64 64" width="100%" height="100%"><polygon points="32,8 13,32 22,32 11,48 53,48 42,32 51,32" fill="#10b981" stroke="#fde68a" stroke-width="2"/><rect x="27" y="48" width="10" height="9" rx="2" fill="#92400e"/><polygon points="32,3 34,8 39,8 35,11 36,16 32,13 28,16 29,11 25,8 30,8" fill="#fde047"/><circle cx="26" cy="28" r="2.8" fill="#be123c"/><circle cx="38" cy="36" r="2.8" fill="#38bdf8"/><circle cx="22" cy="42" r="2.8" fill="#fbbf24"/></svg>`,
+      gift: `<svg viewBox="0 0 64 64" width="100%" height="100%"><rect x="13" y="25" width="38" height="30" rx="4" fill="#be123c" stroke="#fffdf7" stroke-width="2"/><rect x="10" y="19" width="44" height="8" rx="3" fill="#881337" stroke="#fffdf7" stroke-width="2"/><rect x="29" y="19" width="6" height="36" fill="#fbbf24"/><path d="M32 19 C22 9, 16 19, 32 19 C48 19, 42 9, 32 19 Z" fill="none" stroke="#fbbf24" stroke-width="4"/></svg>`,
+      mittens: `<svg viewBox="0 0 64 64" width="100%" height="100%"><path d="M18 44 V26 C18 18, 34 18, 34 26 V44 Z" fill="#10b981" stroke="#fffdf7" stroke-width="2"/><rect x="15" y="42" width="22" height="7" rx="3.5" fill="#be123c"/><path d="M32 32 H39 A4 4 0 0 1 39 39 H34" fill="#10b981" stroke="#fffdf7" stroke-width="2"/><path d="M22 28 H30" stroke="#fde68a" stroke-width="2.5" stroke-linecap="round"/></svg>`,
+      candycane: `<svg viewBox="0 0 64 64" width="100%" height="100%"><path d="M24 50 V22 A10 10 0 0 1 44 22 V28" fill="none" stroke="#fffdf7" stroke-width="10" stroke-linecap="round"/><path d="M24 50 V22 A10 10 0 0 1 44 22 V28" fill="none" stroke="#be123c" stroke-width="10" stroke-linecap="round" stroke-dasharray="7 7"/></svg>`,
+      snowglobe: `<svg viewBox="0 0 64 64" width="100%" height="100%"><circle cx="32" cy="30" r="18" fill="rgba(224,242,254,0.34)" stroke="#ffffff" stroke-width="2.5"/><polygon points="32,18 23,35 41,35" fill="#10b981"/><rect x="18" y="46" width="28" height="8" rx="3" fill="#881337" stroke="#fbbf24" stroke-width="1.5"/><circle cx="25" cy="24" r="1.6" fill="#ffffff"/><circle cx="38" cy="26" r="1.6" fill="#ffffff"/><circle cx="32" cy="15" r="1.5" fill="#fde047"/></svg>`,
+      reindeer: `<svg viewBox="0 0 64 64" width="100%" height="100%"><ellipse cx="32" cy="39" rx="13" ry="11" fill="#b45309"/><circle cx="32" cy="24" r="9" fill="#d97706"/><path d="M26 16 L20 6 M23 11 L17 11 M38 16 L44 6 M41 11 L47 11" stroke="#fde68a" stroke-width="3" stroke-linecap="round"/><circle cx="29" cy="22" r="2" fill="#ffffff"/><circle cx="35" cy="22" r="2" fill="#ffffff"/><circle cx="32" cy="27" r="4" fill="#ef4444"/></svg>`,
+      sleigh: `<svg viewBox="0 0 64 64" width="100%" height="100%"><path d="M13 42 L19 26 H49 L52 42 Z" fill="#be123c" stroke="#fde68a" stroke-width="2"/><path d="M10 49 Q32 53 55 45" fill="none" stroke="#fbbf24" stroke-width="3.5" stroke-linecap="round"/><rect x="25" y="16" width="13" height="10" rx="2" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/></svg>`,
+      star: `<svg viewBox="0 0 64 64" width="100%" height="100%"><polygon points="32,7 39,23 57,24 43,36 48,53 32,43 16,53 21,36 7,24 25,23" fill="#fbbf24" stroke="#fffdf7" stroke-width="2"/><circle cx="32" cy="31" r="4.5" fill="#ffffff"/></svg>`,
+      socks: `<svg viewBox="0 0 64 64" width="100%" height="100%"><path d="M22 14 H36 V36 C36 46, 20 52, 16 44 C13 38, 22 34, 22 34 Z" fill="#be123c" stroke="#fffdf7" stroke-width="2.5"/><rect x="20" y="10" width="18" height="7" rx="3" fill="#fffdf7"/><path d="M17 41 C22 38, 28 42, 26 48" fill="none" stroke="#fde047" stroke-width="2.5"/></svg>`,
+      candle: `<svg viewBox="0 0 64 64" width="100%" height="100%"><rect x="25" y="25" width="14" height="27" rx="2" fill="#fffdf7" stroke="#f59e0b" stroke-width="2"/><path d="M25 33 L39 39 M25 42 L39 48" stroke="#be123c" stroke-width="2.5"/><path d="M32 10 C37 16, 36 22, 32 22 C28 22, 27 16, 32 10 Z" fill="#fbbf24"/><ellipse cx="32" cy="53" rx="14" ry="4" fill="#d97706"/></svg>`,
+      snowflake: `<svg viewBox="0 0 64 64" width="100%" height="100%"><g stroke="#e0f2fe" stroke-width="3.2" stroke-linecap="round"><line x1="32" y1="8" x2="32" y2="56"/><line x1="11" y1="20" x2="53" y2="44"/><line x1="53" y1="20" x2="11" y2="44"/><polyline points="26,14 32,20 38,14"/><polyline points="26,50 32,44 38,50"/></g><circle cx="32" cy="32" r="5" fill="#fbbf24" stroke="#ffffff" stroke-width="1.5"/></svg>`,
+      penguin: `<svg viewBox="0 0 64 64" width="100%" height="100%"><ellipse cx="32" cy="36" rx="14" ry="18" fill="#1e293b"/><ellipse cx="32" cy="38" rx="9" ry="13" fill="#ffffff"/><circle cx="32" cy="18" r="10" fill="#1e293b"/><circle cx="29" cy="17" r="2" fill="#ffffff"/><circle cx="35" cy="17" r="2" fill="#ffffff"/><polygon points="32,19 28,23 36,23" fill="#f59e0b"/><path d="M23 26 H41" stroke="#be123c" stroke-width="4" stroke-linecap="round"/></svg>`,
+      hat: `<svg viewBox="0 0 64 64" width="100%" height="100%"><path d="M14 42 C16 20, 44 16, 48 42 Z" fill="#be123c"/><circle cx="50" cy="42" r="6" fill="#ffffff"/><rect x="11" y="40" width="40" height="9" rx="4.5" fill="#ffffff"/></svg>`,
+      gingerbread_house: `<svg viewBox="0 0 64 64" width="100%" height="100%"><polygon points="32,12 12,30 52,30" fill="#b45309" stroke="#ffffff" stroke-width="3"/><rect x="16" y="30" width="32" height="23" rx="2" fill="#d97706" stroke="#fde68a" stroke-width="2"/><path d="M27 53 V41 A5 5 0 0 1 37 41 V53 Z" fill="#881337"/><circle cx="22" cy="37" r="2.5" fill="#10b981"/><circle cx="42" cy="37" r="2.5" fill="#fbbf24"/></svg>`,
+      cookies: `<svg viewBox="0 0 64 64" width="100%" height="100%"><ellipse cx="32" cy="47" rx="22" ry="6" fill="#fffdf7" stroke="#f59e0b" stroke-width="2"/><circle cx="25" cy="38" r="8" fill="#d97706" stroke="#fde68a" stroke-width="1.5"/><circle cx="39" cy="39" r="7.5" fill="#b45309" stroke="#fde68a" stroke-width="1.5"/><polygon points="32,21 35,27 41,28 36,32 38,38 32,35 26,38 28,32 23,28 29,27" fill="#fbbf24" stroke="#fffdf7" stroke-width="1.5"/></svg>`,
+      lantern: `<svg viewBox="0 0 64 64" width="100%" height="100%"><polygon points="22,20 42,20 38,14 26,14" fill="#1e293b"/><circle cx="32" cy="11" r="3" fill="none" stroke="#fbbf24" stroke-width="2"/><rect x="21" y="20" width="22" height="28" rx="3" fill="rgba(253,224,71,0.38)" stroke="#fbbf24" stroke-width="2.5"/><path d="M32 27 C36 32, 35 38, 32 38 C29 38, 28 32, 32 27 Z" fill="#fde047"/><rect x="18" y="48" width="28" height="5" rx="2" fill="#1e293b"/></svg>`,
+      music_santa: `<svg viewBox="0 0 64 64" width="100%" height="100%"><path d="M30 44 V18 L48 14 V38" fill="none" stroke="#fde68a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="25" cy="44" r="6" fill="#fbbf24"/><circle cx="43" cy="38" r="6" fill="#fbbf24"/><path d="M22 18 C24 9, 36 8, 38 18 Z" fill="#be123c"/><circle cx="39" cy="18" r="3" fill="#ffffff"/><rect x="20" y="17" width="18" height="4" rx="2" fill="#ffffff"/></svg>`,
+      polaroid: `<svg viewBox="0 0 64 64" width="100%" height="100%"><rect x="14" y="12" width="36" height="42" rx="3" fill="#fffdf7" stroke="#fbbf24" stroke-width="2"/><rect x="18" y="16" width="28" height="24" fill="#065f46"/><polygon points="32,19 24,33 40,33" fill="#10b981"/><circle cx="38" cy="21" r="2.5" fill="#fde047"/><line x1="21" y1="46" x2="43" y2="46" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/></svg>`,
+      calendar: `<svg viewBox="0 0 64 64" width="100%" height="100%"><rect x="14" y="16" width="36" height="36" rx="5" fill="#fffdf7" stroke="#fde68a" stroke-width="2"/><path d="M14 21 A5 5 0 0 1 19 16 H45 A5 5 0 0 1 50 21 V27 H14 Z" fill="#9f1239"/><circle cx="24" cy="36" r="2.5" fill="#059669"/><circle cx="32" cy="36" r="2.5" fill="#059669"/><circle cx="40" cy="36" r="2.5" fill="#be123c"/><circle cx="24" cy="44" r="2.5" fill="#059669"/><circle cx="32" cy="44" r="2.5" fill="#f59e0b"/></svg>`,
+      bell: `<svg viewBox="0 0 64 64" width="100%" height="100%"><path d="M18 44 C18 24, 24 15, 32 15 C40 15, 46 24, 46 44 Z" fill="#fbbf24" stroke="#fffdf7" stroke-width="2"/><ellipse cx="32" cy="44" rx="16" ry="4.5" fill="#d97706"/><circle cx="32" cy="50" r="3.8" fill="#fef08a"/><path d="M26 13 Q32 7 38 13" stroke="#be123c" stroke-width="3.5" fill="none"/></svg>`,
+      trophy: `<svg viewBox="0 0 64 64" width="100%" height="100%"><path d="M20 14 H44 V26 C44 34, 38 40, 32 40 C26 40, 20 34, 20 26 Z" fill="#fbbf24" stroke="#fffdf7" stroke-width="2"/><rect x="29" y="40" width="6" height="10" fill="#d97706"/><rect x="22" y="50" width="20" height="6" rx="3" fill="#9f1239"/><polygon points="32,19 34,24 39,24 35,27 36,32 32,29 28,32 29,27 25,24 30,24" fill="#ffffff"/></svg>`
+    };
+
+    // =========================================================================
+    // 24 COZY & FUN GERMAN MISSIONS FOR TEENS (LEVEL A1–A2, AGES 11–16)
+    // Categories: "Kreativ & Foto" | "Rätsel & Wortspiel" | "Cozy Alltag" | "Mini-Challenge"
+    // =========================================================================
+    const ADVENT_DAYS = [
+      {
+        day: 1,
+        title: "Dein perfektes Wintergetränk",
+        category: "Cozy Alltag",
+        duration: "5 Min.",
+        svgType: "cocoa",
+        mission: "Stell dir vor, du bist in einem gemütlichen Winter-Café. Beschreibe dein Lieblingsgetränk im Winter in 3–4 einfachen Sätzen: Was ist drin, wie schmeckt es und wann trinkst du es gern?",
+        vocab: ["die heiße Schokolade", "der Zimt", "der Tee", "süß", "warm", "die Tasse"],
+        starters: [
+          "Mein Lieblingsgetränk im Winter ist...",
+          "Es schmeckt sehr süß und...",
+          "Ich trinke es gern am Abend, wenn..."
+        ]
+      },
+      {
+        day: 2,
+        title: "Makro-Foto aus deinem Zimmer",
+        category: "Kreativ & Foto",
+        duration: "6 Min.",
+        svgType: "polaroid",
+        mission: "Mach ein ganz nahes Foto (Zoom!) von einem Gegenstand in deinem Zimmer (z. B. ein Pullover, eine Taste, eine Tasse oder ein Stift). Zeig das Foto jemandem und schreib 3 Sätze auf Deutsch darüber, was man sieht.",
+        vocab: ["das Foto", "der Gegenstand", "weich", "bunt", "klein", "mein Zimmer"],
+        starters: [
+          "Auf dem Foto sieht man...",
+          "Der Gegenstand ist sehr...",
+          "Er liegt auf meinem..."
+        ]
+      },
+      {
+        day: 3,
+        title: "Der 10-Sekunden-Schlitten-Stopp",
+        category: "Mini-Challenge",
+        duration: "5 Min.",
+        svgType: "sleigh",
+        mission: "Schließ die Augen, starte die Stoppuhr auf deinem Handy (nicht schauen!) und stoppe genau bei 10,00 Sekunden. Du hast 3 Versuche! Schreib danach kurz auf Deutsch, wie viele Sekunden du hattest.",
+        vocab: ["die Stoppuhr", "der Versuch", "schnell", "langsam", "fast", "geschafft"],
+        starters: [
+          "Mein bester Versuch war ... Sekunden.",
+          "Beim ersten Mal war ich zu...",
+          "Die Challenge hat Spaß gemacht, weil..."
+        ]
+      },
+      {
+        day: 4,
+        title: "Geheimcode vom Nordpol",
+        category: "Rätsel & Wortspiel",
+        duration: "6 Min.",
+        svgType: "reindeer",
+        mission: "Entschlüssle diese geheime Nachricht (jeder Buchstabe ist 1 Schritt im Alphabet nach vorn verschoben, also B = A, C = B): „X J O U F S   J T U   D P P M !“ Schreib danach selbst ein 3-Wörter-Geheimwort im gleichen Code.",
+        vocab: ["das Geheimnis", "der Buchstabe", "das Wort", "das Alphabet", "richtig", "schwer"],
+        starters: [
+          "Das geheime Wort heißt...",
+          "Mein eigenes Geheimwort ist...",
+          "Das Rätsel war ganz..."
+        ]
+      },
+      {
+        day: 5,
+        title: "Winter-Playlist mit Beats",
+        category: "Kreativ & Foto",
+        duration: "7 Min.",
+        svgType: "snowman_headphones",
+        mission: "Wähle 3 Lieblingssongs für kalte Wintertage aus (egal in welcher Sprache). Schreib die Titel auf und beschreibe jeden Song mit 1–2 deutschen Adjektiven (z. B. ruhig, cool, energiegeladen).",
+        vocab: ["das Lied", "die Musik", "ruhig", "cool", "fröhlich", "entspannt"],
+        starters: [
+          "Mein erster Song für den Winter ist...",
+          "Dieses Lied klingt sehr...",
+          "Ich höre es gern, wenn ich..."
+        ]
+      },
+      {
+        day: 6,
+        title: "Wochenend-Projekt: 4-Bilder-Comic",
+        category: "Kreativ & Foto",
+        duration: "15 Min.",
+        svgType: "penguin",
+        mission: "Zeichne einen kurzen Comic mit 4 Bildern auf ein Blatt Papier: Ein Pinguin entdeckt zum ersten Mal eine Lichterkette oder einen Schokonikolaus. Schreib in jedes Bild eine kurze Sprechblase auf Deutsch!",
+        vocab: ["der Pinguin", "das Licht", "lecker", "komisch", "überrascht", "die Idee"],
+        starters: [
+          "Nanu, was ist denn das?",
+          "Oh, das glänzt aber schön!",
+          "Das schmeckt ja super!"
+        ]
+      },
+      {
+        day: 7,
+        title: "Wochenend-Quest: Gemütliches Frühstück",
+        category: "Cozy Alltag",
+        duration: "14 Min.",
+        svgType: "cookies",
+        mission: "Es ist Wochenende! Beschreibe dein ideales Sonntagsfrühstück in 5 Sätzen: Was isst du, was trinkst du und mit wem frühstückst du am liebsten?",
+        vocab: ["das Frühstück", "das Brötchen", "der Kakao", "das Obst", "die Pfannkuchen", "gemütlich"],
+        starters: [
+          "Am Sonntag frühstücke ich gern...",
+          "Auf dem Tisch gibt es...",
+          "Dazu trinke ich am liebsten..."
+        ]
+      },
+      {
+        day: 8,
+        title: "Film-Rätsel mit 5 Emojis",
+        category: "Rätsel & Wortspiel",
+        duration: "5 Min.",
+        svgType: "star",
+        mission: "Erfinde für 2 bekannte Filme oder Serien jeweils einen Code aus 5 Emojis (ohne Wörter!). Lass einen Freund oder jemanden aus deiner Familie raten und schreib die Lösung auf Deutsch auf.",
+        vocab: ["der Film", "die Serie", "raten", "die Lösung", "lustig", "spannend"],
+        starters: [
+          "Mein erster Film hat diese Emojis: ...",
+          "Die Lösung ist...",
+          "Ich mag diesen Film, weil..."
+        ]
+      },
+      {
+        day: 9,
+        title: "Linke-Hand-Challenge",
+        category: "Mini-Challenge",
+        duration: "6 Min.",
+        svgType: "mittens",
+        mission: "Nimm einen Stift in deine nicht-dominante Hand (Linkshänder nehmen rechts, Rechtshänder links). Schreib deinen Namen und zeichne einen Weihnachtsstern! Schreib danach 2 Sätze, wie das geklappt hat.",
+        vocab: ["die Hand", "der Stern", "zeichnen", "lustig", "schwierig", "schief"],
+        starters: [
+          "Mit der anderen Hand zu schreiben ist...",
+          "Mein Stern sieht ein bisschen ... aus.",
+          "Trotzdem hat es..."
+        ]
+      },
+      {
+        day: 10,
+        title: "Mein Cozy-Spot zu Hause",
+        category: "Cozy Alltag",
+        duration: "6 Min.",
+        svgType: "candle",
+        mission: "Welcher Platz in deinem Zimmer oder deiner Wohnung ist im Winter am gemütlichsten (Bett, Sessel, Schreibtisch, Fensterbank)? Beschreibe diesen Ort in 4 einfachen Sätzen.",
+        vocab: ["der Platz", "die Decke", "das Kissen", "die Lampe", "warm", "entspannen"],
+        starters: [
+          "Mein Lieblingsplatz im Winter ist...",
+          "Dort gibt es eine weiche...",
+          "Hier kann ich super..."
+        ]
+      },
+      {
+        day: 11,
+        title: "Wort-Schlange im Schnee",
+        category: "Rätsel & Wortspiel",
+        duration: "7 Min.",
+        svgType: "snowflake",
+        mission: "Baue eine deutsche Wort-Kette mit 8 Wörtern! Jedes neue Wort beginnt mit dem LETZTEN Buchstaben des Wortes davor (Beispiel: SCHNEE → EIS → SONNE → ...). Keine Namen erlaubt!",
+        vocab: ["der Schnee", "das Eis", "der Stern", "die Nacht", "der Traum", "die Musik"],
+        starters: [
+          "Mein Startwort ist...",
+          "Das längste Wort in meiner Kette ist...",
+          "Insgesamt habe ich ... Wörter gefunden."
+        ]
+      },
+      {
+        day: 12,
+        title: "Ein Song-Cover neu designen",
+        category: "Kreativ & Foto",
+        duration: "8 Min.",
+        svgType: "music_santa",
+        mission: "Zeichne ein neues, cooles Winter-Cover für deinen aktuellen Lieblingssong (nur mit 3 Farben!). Schreib auf Deutsch dazu, warum du genau diese Farben gewählt hast.",
+        vocab: ["die Farbe", "rot", "grün", "gold", "dunkelblau", "passen"],
+        starters: [
+          "Für mein Cover habe ich ... und ... benutzt.",
+          "Diese Farben passen gut, weil...",
+          "Auf dem Bild sieht man..."
+        ]
+      },
+      {
+        day: 13,
+        title: "Wochenend-Projekt: Papier-Brücke",
+        category: "Mini-Challenge",
+        duration: "15 Min.",
+        svgType: "gingerbread_house",
+        mission: "Lege zwei Bücher 20 cm auseinander. Baue nur aus ZWEI Blättern Papier (ohne Kleber!) eine Brücke dazwischen, die ein Handy oder viele Münzen hält. Tipp: Falte das Papier wie eine Ziehharmonika! Schreib kurz auf Deutsch, wie stabil deine Brücke war.",
+        vocab: ["das Papier", "das Buch", "die Brücke", "falten", "stabil", "halten"],
+        starters: [
+          "Meine Papier-Brücke war sehr...",
+          "Sie hat ... getragen!",
+          "Der beste Trick war..."
+        ]
+      },
+      {
+        day: 14,
+        title: "Wochenend-Quest: Winter-Spaziergang-Bingo",
+        category: "Cozy Alltag",
+        duration: "14 Min.",
+        svgType: "tree",
+        mission: "Schau aus dem Fenster oder geh 10 Minuten spazieren. Finde 4 winterliche Dinge (z. B. Lichter, einen Hund im Mantel, einen Tannenbaum, kalten Atem) und schreib 4 Sätze mit „Ich sehe...“ oder „Es gibt...“.",
+        vocab: ["das Fenster", "die Lichter", "der Baum", "der Mantel", "kalt", "die Straße"],
+        starters: [
+          "Draußen sehe ich...",
+          "An einem Fenster hängen...",
+          "Die Luft ist heute sehr..."
+        ]
+      },
+      {
+        day: 15,
+        title: "Geheimes Kompliment verstecken",
+        category: "Cozy Alltag",
+        duration: "5 Min.",
+        svgType: "gift",
+        mission: "Schreib ein nettes, kurzes Kompliment auf einen Zettel (auf Deutsch oder in deiner Sprache) und verstecke ihn für jemanden aus deiner Familie oder Klasse. Schreib danach auf Deutsch, für wen der Zettel war.",
+        vocab: ["der Zettel", "die Nachricht", "nett", "überraschen", "die Freude", "lächeln"],
+        starters: [
+          "Ich habe einen Zettel für ... geschrieben.",
+          "Auf dem Zettel steht: Du bist...",
+          "Ich habe ihn in/auf ... versteckt."
+        ]
+      },
+      {
+        day: 16,
+        title: "Das 3-Schalter-Rätsel",
+        category: "Rätsel & Wortspiel",
+        duration: "6 Min.",
+        svgType: "lantern",
+        mission: "Vor einem geschlossenen Raum sind 3 Lichtschalter. Drinnen ist 1 normale Glühbirne. Du darfst die Schalter drücken, wie du willst, und dann EINMAL die Tür öffnen. Wie weißt du sicher, welcher Schalter zur Lampe gehört? (Tipp: Eine Lampe wird nicht nur hell, sondern auch warm!)",
+        vocab: ["der Schalter", "die Lampe", "die Tür", "hell", "warm", "warten"],
+        starters: [
+          "Zuerst mache ich Schalter 1...",
+          "Dann warte ich eine Minute und...",
+          "Wenn die Lampe warm ist, weiß ich..."
+        ]
+      },
+      {
+        day: 17,
+        title: "6-Wörter-Wintergeschichte",
+        category: "Kreativ & Foto",
+        duration: "6 Min.",
+        svgType: "snowglobe",
+        mission: "Schreib eine komplette Winter- oder Mystery-Geschichte mit GENAU 6 deutschen Wörtern! Jedes Wort zählt (Beispiel: „Schnee fällt leise. Ein Brief liegt.“).",
+        vocab: ["der Schnee", "der Brief", "die Nacht", "plötzlich", "das Licht", "das Wunder"],
+        starters: [
+          "Meine 6 Wörter sind: ...",
+          "Die Geschichte handelt von..."
+        ]
+      },
+      {
+        day: 18,
+        title: "Cozy-Debatte: Sommer oder Winter?",
+        category: "Cozy Alltag",
+        duration: "7 Min.",
+        svgType: "hat",
+        mission: "Was findest du cooler: heiße Sommertage oder gemütliche Winterabende? Schreib 2 Gründe für deine Wahl auf Deutsch.",
+        vocab: ["der Sommer", "der Winter", "besser", "gemütlich", "die Ferien", "kalt"],
+        starters: [
+          "Ich finde den ... besser als den ...",
+          "Erstens mag ich...",
+          "Zweitens kann man im ... super..."
+        ]
+      },
+      {
+        day: 19,
+        title: "Münzwurf-Rekord",
+        category: "Mini-Challenge",
+        duration: "5 Min.",
+        svgType: "bell",
+        mission: "Nimm eine Münze und wirf sie so oft, bis du 3-mal hintereinander „Kopf“ bekommst. Rate vorher: Wie viele Würfe brauchst du? Schreib das Ergebnis auf Deutsch auf.",
+        vocab: ["die Münze", "werfen", "Kopf oder Zahl", "glücklich", "mal", "der Rekord"],
+        starters: [
+          "Ich habe ... Würfe gebraucht.",
+          "Mein Tipp vorher war...",
+          "Am Ende hatte ich drei Mal..."
+        ]
+      },
+      {
+        day: 20,
+        title: "Wochenend-Projekt: Zeitkapsel-Brief",
+        category: "Kreativ & Foto",
+        duration: "15 Min.",
+        svgType: "calendar",
+        mission: "Schreib einen kurzen Brief an dein zukünftiges Ich für nächsten Dezember! Schreib auf Deutsch: deine 2 Lieblingssongs jetzt, dein Lieblingsessen und einen Wunsch für das neue Jahr.",
+        vocab: ["die Zukunft", "der Wunsch", "das Lieblingsessen", "nächstes Jahr", "gesund", "glücklich"],
+        starters: [
+          "Hallo Zukunft! Gerade höre ich am liebsten...",
+          "Mein Lieblingsessen ist aktuell...",
+          "Für nächstes Jahr wünsche ich mir..."
+        ]
+      },
+      {
+        day: 21,
+        title: "Wochenend-Quest: Kartenhaus-Architekt",
+        category: "Mini-Challenge",
+        duration: "15 Min.",
+        svgType: "candycane",
+        mission: "Baue aus Spielkarten (ohne Kleber!) einen Turm mit mindestens 2 Etagen. Tipp: Auf einer Tischdecke rutschen die Karten nicht weg! Mach ein Foto, bevor er umfällt, und beschreibe ihn in 3 Sätzen.",
+        vocab: ["die Spielkarte", "der Turm", "hoch", "vorsichtig", "bauen", "umfallen"],
+        starters: [
+          "Mein Kartenhaus hat ... Etagen.",
+          "Ich musste sehr vorsichtig sein, weil...",
+          "Es stand auf..."
+        ]
+      },
+      {
+        day: 22,
+        title: "Die zwei Wichtel an der Weggabelung",
+        category: "Rätsel & Wortspiel",
+        duration: "6 Min.",
+        svgType: "gingerbread",
+        mission: "Zwei Wichtel stehen vor zwei Wegen: Ein Weg führt ins warme Café, einer in den tiefen Schnee. Ein Wichtel sagt immer die Wahrheit, einer lügt immer. Du darfst EINEM Wichtel EINE Frage stellen. Was fragst du?",
+        vocab: ["der Wichtel", "der Weg", "die Wahrheit", "lügen", "fragen", "sicher"],
+        starters: [
+          "Ich frage einen Wichtel: Welchen Weg würde der andere Wichtel...",
+          "Dann nehme ich genau den ... Weg!"
+        ]
+      },
+      {
+        day: 23,
+        title: "2 Wahrheiten & 1 Winter-Wunsch",
+        category: "Cozy Alltag",
+        duration: "6 Min.",
+        svgType: "socks",
+        mission: "Schreib 3 Sätze über dich auf Deutsch: Zwei Sätze sind wahr (was du im Winter immer oder nie machst) und ein Satz ist ein Wunsch für die Ferien. Lass jemanden raten, was der Wunsch ist!",
+        vocab: ["immer", "nie", "manchmal", "die Ferien", "ausschlafen", "reisen"],
+        starters: [
+          "1. Im Winter trage ich immer...",
+          "2. Ich esse nie...",
+          "3. In den Ferien möchte ich gern..."
+        ]
+      },
+      {
+        day: 24,
+        title: "Finale: Deine Jahres-Awards!",
+        category: "Kreativ & Foto",
+        duration: "8 Min.",
+        svgType: "trophy",
+        mission: "Geschafft – Tag 24! Verleihe 3 lustige oder schöne Awards für dein Jahr auf Deutsch: „Bester Snack des Jahres“, „Lustigster Moment“ und „Bester Song“.",
+        vocab: ["der Preis", "der Gewinner", "der Moment", "der Snack", "stolz", "feiern"],
+        starters: [
+          "Der Award für den besten Snack geht an...",
+          "Mein lustigster Moment dieses Jahr war...",
+          "Ich bin stolz darauf, dass ich..."
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // STATE MANAGEMENT & LOCALSTORAGE PERSISTENCE
+    // =========================================================================
+    const STORAGE_KEY = "deutsch_teen_advent_a1_a2_v1";
+    const DOOR_THEMES = ["theme-berry", "theme-forest", "theme-honey", "theme-plum"];
+
+    let state = {
+      opened: [],
+      completed: [],
+      previewAll: false
+    };
+
+    let activeDay = null;
+
+    // DOM Elements
+    const calendarGrid = document.getElementById("calendarGrid");
+    const progressText = document.getElementById("progressText");
+    const progressFill = document.getElementById("progressFill");
+    const previewToggle = document.getElementById("previewToggle");
+    const resetBtn = document.getElementById("resetBtn");
+    const confirmBar = document.getElementById("confirmBar");
+    const confirmYes = document.getElementById("confirmYes");
+    const confirmNo = document.getElementById("confirmNo");
+    const toast = document.getElementById("toast");
+
+    // Modal DOM
+    const modalBackdrop = document.getElementById("modalBackdrop");
+    const modalClose = document.getElementById("modalClose");
+    const modalArt = document.getElementById("modalArt");
+    const modalDay = document.getElementById("modalDay");
+    const modalCategory = document.getElementById("modalCategory");
+    const modalDuration = document.getElementById("modalDuration");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalMission = document.getElementById("modalMission");
+    const vocabToggle = document.getElementById("vocabToggle");
+    const vocabContent = document.getElementById("vocabContent");
+    const vocabList = document.getElementById("vocabList");
+    const starterList = document.getElementById("starterList");
+    const btnComplete = document.getElementById("btnComplete");
+
+    function loadState() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+        if (saved) {
+          state.opened = Array.isArray(saved.opened) ? saved.opened : [];
+          state.completed = Array.isArray(saved.completed) ? saved.completed : [];
+          state.previewAll = Boolean(saved.previewAll);
+        }
+      } catch (err) {
+        console.warn("localStorage konnte nicht gelesen werden:", err);
+      }
+      previewToggle.checked = state.previewAll;
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (err) {
+        console.warn("localStorage konnte nicht gespeichert werden:", err);
+      }
+    }
+
+    function isDayUnlocked(dayNumber) {
+      if (state.previewAll) return true;
+      const now = new Date();
+      // Month 11 = Dezember
+      if (now.getMonth() === 11) {
+        return now.getDate() >= dayNumber;
+      }
+      return false;
+    }
+
+    function isToday(dayNumber) {
+      const now = new Date();
+      return now.getMonth() === 11 && now.getDate() === dayNumber;
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove("show");
+      }, 2600);
+    }
+
+    function updateProgress() {
+      const count = state.completed.length;
+      const total = ADVENT_DAYS.length;
+      const pct = Math.round((count / total) * 100);
+      progressText.textContent = `${count} / ${total} Missionen geschafft`;
+      progressFill.style.width = `${pct}%`;
+    }
+
+    function renderGrid() {
+      calendarGrid.innerHTML = "";
+
+      ADVENT_DAYS.forEach((item, index) => {
+        const unlocked = isDayUnlocked(item.day);
+        const opened = state.opened.includes(item.day);
+        const completed = state.completed.includes(item.day);
+        const themeClass = DOOR_THEMES[index % DOOR_THEMES.length];
+        const svgGraphic = SVG_LIBRARY[item.svgType] || SVG_LIBRARY.star;
+
+        const door = document.createElement("button");
+        door.type = "button";
+        door.className = `door ${themeClass}`;
+        if (!unlocked) door.classList.add("locked");
+        if (opened) door.classList.add("opened");
+        if (completed) door.classList.add("completed");
+        if (isToday(item.day)) door.classList.add("today-highlight");
+
+        let statusIcon = "🔒";
+        let footerTag = "Gesperrt";
+        let labelText = `${item.day}. Dez`;
+
+        if (completed) {
+          statusIcon = "⭐";
+          footerTag = "Geschafft";
+          labelText = item.title;
+        } else if (opened) {
+          statusIcon = "🎁";
+          footerTag = item.category;
+          labelText = item.title;
+        } else if (unlocked) {
+          statusIcon = "✨";
+          footerTag = "Öffnen";
+          labelText = "Tippe zum Öffnen";
+        }
+
+        door.innerHTML = `
+          <div class="door-header">
+            <span class="door-num">${item.day}</span>
+            <span class="door-status" aria-hidden="true">${statusIcon}</span>
+          </div>
+          <div class="door-art" aria-hidden="true">${svgGraphic}</div>
+          <div class="door-title">${labelText}</div>
+          <div class="door-tag">${footerTag}</div>
+        `;
+
+        door.addEventListener("click", () => {
+          if (!unlocked) {
+            door.classList.remove("shake");
+            void door.offsetWidth;
+            door.classList.add("shake");
+            showToast(`🔒 Türchen ${item.day} öffnet am ${item.day}. Dezember (oder aktiviere „Vorschau“ unten)!`);
+            return;
+          }
+
+          if (!state.opened.includes(item.day)) {
+            state.opened.push(item.day);
+            saveState();
+            renderGrid();
+          }
+
+          openModal(item);
+        });
+
+        calendarGrid.appendChild(door);
+      });
+
+      updateProgress();
+    }
+
+    function openModal(item) {
+      activeDay = item.day;
+      modalArt.innerHTML = SVG_LIBRARY[item.svgType] || SVG_LIBRARY.star;
+      modalDay.textContent = `Tag ${item.day}`;
+      modalCategory.textContent = item.category;
+      modalDuration.textContent = `⏱ ${item.duration}`;
+      modalTitle.textContent = item.title;
+      modalMission.textContent = item.mission;
+
+      // Populate German Vocabulary & Sentence Starters
+      vocabList.innerHTML = "";
+      item.vocab.forEach((word) => {
+        const chip = document.createElement("span");
+        chip.className = "vocab-chip";
+        chip.textContent = word;
+        vocabList.appendChild(chip);
+      });
+
+      starterList.innerHTML = "";
+      item.starters.forEach((starter) => {
+        const li = document.createElement("li");
+        li.textContent = starter;
+        starterList.appendChild(li);
+      });
+
+      vocabContent.classList.remove("visible");
+      updateCompleteButton();
+      modalBackdrop.classList.add("active");
+    }
+
+    function closeModal() {
+      modalBackdrop.classList.remove("active");
+      activeDay = null;
+    }
+
+    function updateCompleteButton() {
+      const isDone = state.completed.includes(activeDay);
+      if (isDone) {
+        btnComplete.textContent = "⭐ Mission geschafft! (Klicken zum Rückgängigmachen)";
+        btnComplete.classList.add("is-done");
+      } else {
+        btnComplete.textContent = "Mission geschafft! 🎉";
+        btnComplete.classList.remove("is-done");
+      }
+    }
+
+    // Event Listeners
+    btnComplete.addEventListener("click", () => {
+      if (activeDay === null) return;
+      const idx = state.completed.indexOf(activeDay);
+      if (idx === -1) {
+        state.completed.push(activeDay);
+        launchConfetti();
+        showToast(`🎉 Super gemacht! Tag ${activeDay} abgeschlossen!`);
+      } else {
+        state.completed.splice(idx, 1);
+      }
+      saveState();
+      updateCompleteButton();
+      renderGrid();
+    });
+
+    vocabToggle.addEventListener("click", () => {
+      vocabContent.classList.toggle("visible");
+    });
+
+    modalClose.addEventListener("click", closeModal);
+    modalBackdrop.addEventListener("click", (e) => {
+      if (e.target === modalBackdrop) closeModal();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && modalBackdrop.classList.contains("active")) {
+        closeModal();
+      }
+    });
+
+    previewToggle.addEventListener("change", (e) => {
+      state.previewAll = e.target.checked;
+      saveState();
+      renderGrid();
+      showToast(state.previewAll ? "✨ Vorschau AN: Alle 24 Türchen sind offen!" : "🔒 Dezember-Datums-Sperre AN");
+    });
+
+    // Inline confirmation bar in footer
+    resetBtn.addEventListener("click", () => {
+      resetBtn.style.display = "none";
+      confirmBar.classList.add("visible");
+    });
+
+    confirmNo.addEventListener("click", () => {
+      confirmBar.classList.remove("visible");
+      resetBtn.style.display = "inline-block";
+    });
+
+    confirmYes.addEventListener("click", () => {
+      state.opened = [];
+      state.completed = [];
+      saveState();
+      renderGrid();
+      confirmBar.classList.remove("visible");
+      resetBtn.style.display = "inline-block";
+      showToast("❄️ Fortschritt wurde zurückgesetzt!");
+    });
+
+    // =========================================================================
+    // FESTIVE SNOWFALL & CONFETTI CELEBRATION ANIMATIONS
+    // =========================================================================
+    const snowCanvas = document.getElementById("snowCanvas");
+    const snowCtx = snowCanvas.getContext("2d");
+    let snowflakes = [];
+
+    const confettiCanvas = document.getElementById("confettiCanvas");
+    const confettiCtx = confettiCanvas.getContext("2d");
+    let confettiPieces = [];
+
+    function resizeCanvases() {
+      snowCanvas.width = window.innerWidth;
+      snowCanvas.height = window.innerHeight;
+      confettiCanvas.width = window.innerWidth;
+      confettiCanvas.height = window.innerHeight;
+    }
+
+    function initSnow() {
+      const count = Math.min(85, Math.floor(window.innerWidth / 16));
+      snowflakes = Array.from({ length: count }, () => ({
+        x: Math.random() * snowCanvas.width,
+        y: Math.random() * snowCanvas.height,
+        r: Math.random() * 3 + 1.2,
+        speedY: Math.random() * 0.78 + 0.3,
+        speedX: Math.random() * 0.45 - 0.22,
+        opacity: Math.random() * 0.6 + 0.25
+      }));
+    }
+
+    function launchConfetti() {
+      const colors = ["#9f1239", "#059669", "#fbbf24", "#fffdf7", "#f59e0b", "#34d399"];
+      for (let i = 0; i < 95; i++) {
+        confettiPieces.push({
+          x: confettiCanvas.width / 2 + (Math.random() * 140 - 70),
+          y: confettiCanvas.height / 2,
+          w: Math.random() * 9 + 5,
+          h: Math.random() * 5 + 4,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          vx: (Math.random() - 0.5) * 13,
+          vy: (Math.random() - 0.85) * 13,
+          rot: Math.random() * 360,
+          rotSpeed: (Math.random() - 0.5) * 11,
+          life: 115
+        });
+      }
+    }
+
+    function animate() {
+      snowCtx.clearRect(0, 0, snowCanvas.width, snowCanvas.height);
+      snowflakes.forEach((f) => {
+        f.y += f.speedY;
+        f.x += f.speedX;
+        if (f.y > snowCanvas.height) {
+          f.y = -5;
+          f.x = Math.random() * snowCanvas.width;
+        }
+        if (f.x > snowCanvas.width) f.x = 0;
+        if (f.x < 0) f.x = snowCanvas.width;
+
+        snowCtx.beginPath();
+        snowCtx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        snowCtx.fillStyle = `rgba(255, 255, 255, ${f.opacity})`;
+        snowCtx.fill();
+      });
+
+      if (confettiPieces.length > 0) {
+        confettiCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+        confettiPieces = confettiPieces.filter((p) => p.life > 0);
+        confettiPieces.forEach((p) => {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.3;
+          p.rot += p.rotSpeed;
+          p.life -= 1;
+
+          confettiCtx.save();
+          confettiCtx.translate(p.x, p.y);
+          confettiCtx.rotate((p.rot * Math.PI) / 180);
+          confettiCtx.fillStyle = p.color;
+          confettiCtx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+          confettiCtx.restore();
+        });
+      }
+
+      requestAnimationFrame(animate);
+    }
+
+    window.addEventListener("resize", () => {
+      resizeCanvases();
+      initSnow();
+    });
+
+    window.onload = function () {
+      resizeCanvases();
+      initSnow();
+      loadState();
+      renderGrid();
+      animate();
+    };
+  </script>
+</body>
+</html>
